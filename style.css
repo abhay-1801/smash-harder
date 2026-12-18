@@ -1,0 +1,34 @@
+body{
+    border: 2px solid white;
+    background-color:black;
+    color: white;
+    justify-content: center;
+    margin:50px;
+    max-width: 800px;
+    width: 100vb;
+}
+header{
+    display:flex;
+    margin:20px;
+    backdrop-filter: blur(50px);
+}
+.logo{
+    height:40px;
+    border-radius:50px;
+    margin-right:10px;
+}
+h4{
+    margin-right:35px;
+}
+.playBtn{
+    height:40px;
+    border-radius: 10px;
+}
+.taskbar{
+    display:flex;
+}
+.banner{
+    max-width: 800px;
+    align-items: center;
+    position: relative;
+}
