@@ -11,12 +11,12 @@ body{
     margin:20px auto;
     max-width: 800px;
     width: 95%;
+    overflow-x: hidden;
 }
 header{
     display:flex;
     justify-content: space-evenly;
     width:100%;
-    backdrop-filter: blur(50px);
 }
 .logo{
     height:40px;
@@ -40,7 +40,7 @@ div.bannerCont{
     justify-content: center;
 }
 .banner{
-    max-width: 750px;
+    max-width: 95%;
     justify-content: center;
     position: relative;
 
@@ -48,14 +48,12 @@ div.bannerCont{
 section{
     display:flex;
     width:100%;
+
 }
 div.abGrow{
     display:flex;
     width:100%;
     justify-content: space-evenly;
-}
-h2{
-    
 }
 .cntnr{
     margin:0px 20px 5px 10px;
@@ -65,6 +63,7 @@ div.grow{
     height:130px;
     border:2px dashed white;
     margin:8px 6px 8px 6px;
+    padding-bottom: 5px;
     text-align: center;
     border-radius: 8px;
 }
@@ -74,9 +73,25 @@ div.grow{
     margin-top: 10px;
     border-radius: 8px;
 }
+section.about{
+    display: flex;
+    flex-direction: column;
+    width:100%;
+    justify-content: center;
+}
+
 pre{
     margin:0;
-    font-size:0.8em;
+    font-size:1em;
+}
+div.linkContainer{
+    display:flex;
+    justify-content: space-evenly;
+}
+.link{
+    width:50px;
+    height:50px;
+    border-radius: 20px;
 }
 section.vid{
     display: flex;
@@ -86,4 +101,19 @@ section.vid{
     width: 25%;
     aspect-ratio: 16/9;
     margin:5px 10px 5px 10px;
+}
+
+
+@media (max-width:600px){
+    body{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid white;
+    background-color:black;
+    color: white;
+    justify-content: center;
+    margin:10px auto;
+    max-width: 720px;
+    width: 100dvb;
+}
 }
