@@ -1,31 +1,43 @@
+html{
+    width:100%;
+}
 body{
+    display: flex;
+    flex-direction: column;
     border: 2px solid white;
     background-color:black;
     color: white;
     justify-content: center;
-    margin:50px;
+    margin:20px auto;
     max-width: 800px;
-    width: 100vb;
+    width: 95%;
 }
 header{
     display:flex;
-    margin:20px;
+    justify-content: space-evenly;
+    width:100%;
     backdrop-filter: blur(50px);
 }
 .logo{
     height:40px;
     border-radius:50px;
-    margin-right:10px;
+    margin-top:10px;
 }
 h4{
-    margin:8px 10px 5px 10px;
+    margin:20px 15px 5px 15px;
 }
 .playBtn{
     height:35px;
+    margin-top: 10px;
     border-radius:15px;
 }
 .taskbar{
     display:flex;
+}
+div.bannerCont{
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
 }
 .banner{
     max-width: 750px;
@@ -35,13 +47,18 @@ h4{
 }
 section{
     display:flex;
-
+    width:100%;
 }
 div.abGrow{
     display:flex;
+    width:100%;
+    justify-content: space-evenly;
 }
 h2{
-    margin:0 1px 10px 180px;
+    
+}
+.cntnr{
+    margin:0px 20px 5px 10px;
 }
 div.grow{
     width:100px;
@@ -59,6 +76,14 @@ div.grow{
 }
 pre{
     margin:0;
-    word-spacing: 1.5px;
-    
+    font-size:0.8em;
+}
+section.vid{
+    display: flex;
+    flex-wrap: wrap;
+}
+.video{
+    width: 25%;
+    aspect-ratio: 16/9;
+    margin:5px 10px 5px 10px;
 }
